@@ -72,5 +72,5 @@ Building production-ready **RAG systems**, **LLM-powered applications**, and **s
 ---
 
 <div align="center">
-  <i>Always happy to collaborate on GenAI, RAG, and distributed systems projects!</i>
+  <i>Always happy to collaborate on GenAI, RAG, Machine Learning, Deep Learning and distributed systems projects!</i>
 </div>

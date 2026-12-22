@@ -17,8 +17,6 @@ Building production-ready **RAG systems**, **LLM-powered applications**, and **s
 - 💼 **Software Developer** at **Byteridge**, Hyderabad (5 years of software engineering experience)
 - 🚀 Focused on **LLMs, RAG, AI Agents, Deep Learning, NLP**, and **distributed backend systems**
 - ☁️ Experienced in deploying scalable AI workflows on **AWS** (Bedrock, S3, SQS, EC2, IAM) with **FastAPI**, **LangChain**, and **pgvector**
-- 📫 Reach me at **arorajasman97@gmail.com**
-
 ---
 
 ## 🛠️ Tech Stack
